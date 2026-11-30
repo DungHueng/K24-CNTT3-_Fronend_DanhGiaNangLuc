@@ -1,0 +1,78 @@
+/* HOAN_THIEN: viết CSS cho bài làm tại đây (hoặc tách thành nhiều tệp CSS nhỏ). */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2937;
+}
+
+.header {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  padding: 15px;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  width: 1200px;
+  padding-left: 150px;
+  align-items: center;
+}
+
+.add-btn {
+  background-color: red;
+  padding: 10px 10px;
+  border-radius: 10px;
+  height: 40px;
+  border: none;
+  color: white;
+}
+
+.main-table {
+  display: flex;
+  justify-content: center;
+
+}
+
+td {
+  background-color: white;
+  border-top: 1px solid lightgray;
+}
+
+th {
+  background-color: lightgray;
+  width: 160px;
+}
+
+.edit {
+  border: 1px solid lightgray;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin-right: 10px;
+}
+
+.delete {
+  border: 1px solid red;
+  background-color: white;
+  color: red;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+.active {
+  background-color: lightgreen;
+  color: green;
+  padding: 1px 6px;
+  Border-radius: 15px;
+  font-weight: bold;
+}
+
+.inactive {
+  border: 1px solid lightgray;
+  border-radius: 15px;
+  padding: 1px 6px;
+  background-color: lightgray;
+  font-weight: bold;
+}
