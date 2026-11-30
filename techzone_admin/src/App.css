@@ -1,78 +1,156 @@
 /* HOAN_THIEN: viết CSS cho bài làm tại đây (hoặc tách thành nhiều tệp CSS nhỏ). */
 body {
-  margin: 0;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  color: #1f2937;
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    color: #1f2937;
+    background: #f8fafc;
 }
 
 .header {
-  background-color: red;
-  color: white;
-  font-weight: bold;
-  padding: 15px;
+    background-color: #b91c1c;
+    color: white;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.content {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 16px 24px;
 }
 
 .title {
-  display: flex;
-  justify-content: space-between;
-  padding: 10px;
-  width: 1200px;
-  padding-left: 150px;
-  align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
 }
 
 .add-btn {
-  background-color: red;
-  padding: 10px 10px;
-  border-radius: 10px;
-  height: 40px;
-  border: none;
-  color: white;
+    background-color: #b91c1c;
+    padding: 10px 14px;
+    border-radius: 10px;
+    height: 40px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.filters {
+    display: grid;
+    grid-template-columns: minmax(240px, 2fr) minmax(180px, 1fr) minmax(180px, 1fr);
+    gap: 16px;
+    margin: 8px 10px 20px;
+}
+
+.filters label {
+    display: grid;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.filters input,
+.filters select {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    font: inherit;
 }
 
 .main-table {
-  display: flex;
-  justify-content: center;
-
+    overflow-x: auto;
+    min-height: 70px;
+    background: white;
 }
 
-td {
-  background-color: white;
-  border-top: 1px solid lightgray;
+.main-table table {
+    width: 100%;
+    border-collapse: collapse;
 }
 
-th {
-  background-color: lightgray;
-  width: 160px;
+.main-table td,
+.main-table th {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.main-table th {
+    background-color: #e2e8f0;
 }
 
 .edit {
-  border: 1px solid lightgray;
-  border-radius: 5px;
-  padding: 5px 10px;
-  margin-right: 10px;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    padding: 5px 10px;
+    margin-right: 10px;
 }
 
 .delete {
-  border: 1px solid red;
-  background-color: white;
-  color: red;
-  border-radius: 5px;
-  padding: 5px 10px;
+    border: 1px solid red;
+    background-color: white;
+    color: red;
+    border-radius: 5px;
+    padding: 5px 10px;
 }
 
 .active {
-  background-color: lightgreen;
-  color: green;
-  padding: 1px 6px;
-  Border-radius: 15px;
-  font-weight: bold;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 1px 6px;
+    border-radius: 15px;
+    font-weight: bold;
 }
 
 .inactive {
-  border: 1px solid lightgray;
-  border-radius: 15px;
-  padding: 1px 6px;
-  background-color: lightgray;
-  font-weight: bold;
+    border: 1px solid #cbd5e1;
+    border-radius: 15px;
+    padding: 1px 6px;
+    background-color: #f1f5f9;
+    font-weight: bold;
+}
+
+.pagination {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 14px 10px;
+}
+
+.pagination button {
+    padding: 7px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+}
+
+.pagination button:disabled {
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: #b91c1c;
+}
+
+@media (max-width: 700px) {
+    .content {
+        padding: 12px;
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+    }
+
+    .pagination {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 }
